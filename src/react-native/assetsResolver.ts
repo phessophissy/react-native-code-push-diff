@@ -40,7 +40,7 @@ const setCustomSourceTransformer: SetSourceTransformer =
   Image.resolveAssetSource.addCustomSourceTransformer || Image.resolveAssetSource.setCustomSourceTransformer
 
 if (__DEV__ && typeof setCustomSourceTransformer !== 'function') {
-  throw new Error('There is no setCustomSourceTransformer frunction')
+  throw new Error('There is no setCustomSourceTransformer function')
 }
 
 export const setupCustomSourceTransformer = (mainBundlePath: string) =>
